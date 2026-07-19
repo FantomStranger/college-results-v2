@@ -6,8 +6,8 @@ st.title("College Results Dashboard")
 
 @st.cache_data(ttl=60)
 def load_students():
-	response = requests.get("https://college-results-v2-production.up.railway.app/students")    
-    	return response.json()
+    response = requests.get("https://college-results-v2-production.up.railway.app/students")    
+    return response.json()
 
 students = load_students()
 df = pd.DataFrame(students)
