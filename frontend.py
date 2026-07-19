@@ -6,7 +6,7 @@ st.title("College Results Dashboard")
 
 @st.cache_data(ttl=60)
 def load_students():
-    response = requests.get("http://127.0.0.1:8000/students")
+    
     return response.json()
 
 students = load_students()
